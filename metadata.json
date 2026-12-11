@@ -1,0 +1,6 @@
+{
+  "name": "KurdiSub Studio",
+  "description": "Kurdish video translator and subtitle studio with AI transcription, Sorani and Kurmanji translation, live subtitle styling, and SRT/VTT export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

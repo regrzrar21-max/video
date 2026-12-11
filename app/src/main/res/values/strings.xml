@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">KurdiSub Studio</string>
+    <string name="brand_subtitle">وەرگێڕ و ژێرنووسی کوردی بە زیرەکی دەستکرد</string>
+    <string name="ai_ready_badge">Firebase AI • ئامادەیە</string>
+
+    <!-- Actions & Navigation -->
+    <string name="action_pick_video">هەڵبژاردنی ڤیدیۆ</string>
+    <string name="action_change_video">گۆڕینی ڤیدیۆ</string>
+    <string name="action_import_srt">هێنانی SRT / VTT</string>
+    <string name="action_export_srt">هەناردەی SRT</string>
+    <string name="action_export_vtt">هەناردەی VTT</string>
+    <string name="action_share_srt">هاوبەشکردن</string>
+    <string name="action_copy_srt">لەبەرگرتنەوەی SRT</string>
+    <string name="action_load_sample">تاقیکردنەوەی نموونە</string>
+    <string name="action_add_cue">زیادکردنی دێڕ</string>
+    <string name="action_delete_cue">سڕینەوە</string>
+    <string name="action_play_pause">لێدان یان وەستان</string>
+    <string name="action_seek_back">گەڕانەوە ٥ چرکە</string>
+    <string name="action_seek_forward">پێشخستن ٥ چرکە</string>
+    <string name="action_mute_toggle">دەنگ یان بێدەنگ</string>
+
+    <!-- Tabs -->
+    <string name="tab_cues">دێڕەکان</string>
+    <string name="tab_style">ستایل</string>
+    <string name="tab_ai_export">زیرەکی و هەناردە</string>
+
+    <!-- Video Stage -->
+    <string name="stage_empty_title">ستۆدیۆی ژێرنووسی کوردی</string>
+    <string name="stage_empty_desc">ڤیدیۆیەک هەڵبژێرە بۆ وەرگێڕانی ڕاستەوخۆ بە ژێرنووسی کوردی، یان فایلێکی SRT بهێنە.</string>
+    <string name="stage_preview_label">پیشاندانی زیندوو</string>
+
+    <!-- Style Controls -->
+    <string name="style_section_title">شێواز و ڕوونمای ژێرنووس</string>
+    <string name="style_font_label">فۆنتی کوردی</string>
+    <string name="style_size_label">قەبارەی فۆنت</string>
+    <string name="style_position_label">شوێنی ژێرنووس</string>
+    <string name="style_pos_top">سەرەوە</string>
+    <string name="style_pos_middle">ناوەڕاست</string>
+    <string name="style_pos_bottom">خوارەوە</string>
+    <string name="style_bg_opacity_label">تاریکی پاشبنەما</string>
+    <string name="style_text_color_label">ڕەنگی دەق</string>
+    <string name="style_show_bg_label">پاشبنەمای تاریک</string>
+    <string name="style_outline_label">سێبەر و چوارچێوە</string>
+
+    <!-- AI Studio -->
+    <string name="ai_section_title">وەرگێڕ و دەرهێنانی زیرەک</string>
+    <string name="ai_dialect_label">شێوەزاری کوردی</string>
+    <string name="dialect_sorani">کوردی ناوەندی (سۆرانی)</string>
+    <string name="dialect_kurmanji">کورمانجی (لاتینی)</string>
+    <string name="ai_transcribe_video">دەرهێنان و وەرگێڕانی ڤیدیۆ</string>
+    <string name="ai_translate_text_btn">وەرگێڕانی دەق / SRT بە زیرەکی</string>
+    <string name="ai_polish_kurdish">باشترکردن و ڕێنووس (کوردی)</string>
+    <string name="ai_source_hint_label">تێبینی زمانی سەرچاوە (بۆ نموونە: ئینگلیزی، عەرەبی، فارسی)</string>
+    <string name="ai_source_hint_placeholder">ئۆتۆماتیکی (یان ئینگلیزی، عەرەبی...)</string>
+    <string name="ai_paste_dialog_title">وەرگێڕانی دەق یان SRT بۆ کوردی</string>
+    <string name="ai_paste_placeholder">دێڕەکانی گفتوگۆ یان ناوەڕۆکی SRT لێرە بنووسە یان بلکێنە...</string>
+    <string name="ai_translate_confirm">وەرگێڕە بۆ کوردی</string>
+    <string name="action_cancel">پاشگەزبوونەوە</string>
+    <string name="ai_processing">خەریکی شیکردنەوە و وەرگێڕانە...</string>
+    <string name="ai_no_video_error">تکایە سەرەتا ڤیدیۆیەک هەڵبژێرە یان دەق بنووسە.</string>
+
+    <!-- Cue Editor -->
+    <string name="cues_section_title">لیستی دێڕەکانی ژێرنووس</string>
+    <string name="cues_empty_title">هێشتا هیچ ژێرنووسێک نییە</string>
+    <string name="cues_empty_desc">ڤیدیۆیەک هەڵبژێرە و دوگمەی وەرگێڕان دابگرە، یان دێڕێک بە دەست زیاد بکە.</string>
+    <string name="cue_kurdish_label">دەقی کوردی</string>
+    <string name="cue_original_label">دەقی سەرچاوە</string>
+    <string name="cue_start_label">دەستپێک</string>
+    <string name="cue_end_label">کۆتایی</string>
+
+    <!-- Feedback -->
+    <string name="msg_copied_srt">دەقی SRT لەبەرگیرایەوە</string>
+    <string name="msg_exported_success">فایلەکە بە سەرکەوتوویی پاشەکەوت کرا</string>
+    <string name="msg_imported_success">ژێرنووسەکان بە سەرکەوتوویی هێنران</string>
+    <string name="msg_ai_done">وەرگێڕان و ژێرنووسەکان ئامادەن</string>
+</resources>
